@@ -86,6 +86,18 @@ def directed_edges_from_instance(grid, instance_id, start=None, stops=()):
                     edges.add((parent[current], current))
                     current = parent[current]
                 current_target = tuple(stop)
+        # Every passable cell has one directed route toward the depot. This
+        # lets a vehicle recover from a stochastic slip and reload, while
+        # other street directions remain governed by the seeded one-way map.
+        frontier = [tuple(start)]
+        visited = {tuple(start)}
+        while frontier:
+            current = frontier.pop(0)
+            for neighbor in legal_neighbors(grid, current):
+                if neighbor not in visited:
+                    visited.add(neighbor)
+                    edges.add((neighbor, current))
+                    frontier.append(neighbor)
     return edges
 
 

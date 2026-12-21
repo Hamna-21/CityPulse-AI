@@ -1,0 +1,4 @@
+event,slot,target,affected_vehicles,affected_parcels,recovery_valid,full_day_cost,without_event_cost,additional_cost,full_day_delivered,without_event_delivered,additional_parcels,additional_late,extra_arrival_delay_slots,matched_parcels,full_validated,without_validated,instance_id,group_stamp
+depot_outage,2,2,"['V1', 'V2', 'V3']","['P0022', 'P0040', 'P0001', 'P0004', 'P0007', 'P0013', 'P0019', 'P0025', 'P0028', 'P0043']",True,1395.0,1595.0,-200.0,52,52,0,0,33,52,True,True,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+rival_swarm,5,4,[],[],True,1395.0,1395.0,0.0,52,52,0,0,0,52,True,True,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+rush_parcel,9,5,[],"['R0901', 'R0902', 'R0903', 'R0904', 'R0905']",True,1395.0,1621.0,-226.0,52,47,5,0,6,47,True,True,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)

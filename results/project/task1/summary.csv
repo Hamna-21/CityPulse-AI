@@ -1,0 +1,6 @@
+metric,count,games,rate,ci95_low,ci95_high,instance_id,group_stamp
+win,26,30,0.8666666666666667,0.7031831605558306,0.9469043057578189,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+draw,4,30,0.13333333333333333,0.05309569424218104,0.2968168394441695,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+loss,0,30,0.0,0.0,0.113517091390478,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+total_slip_events,22,30,0.7333333333333333,,,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+total_replans,9,30,0.3,,,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)

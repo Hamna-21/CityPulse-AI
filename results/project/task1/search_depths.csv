@@ -1,0 +1,7 @@
+depth,minimax_nodes,alphabeta_nodes,value,same_value,instance_id,group_stamp
+1,5,5,-10.0,True,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+2,13,13,-13.5,True,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+3,39,30,-11.0,True,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+4,117,63,-11.5,True,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+5,363,124,-9.0,True,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+6,1056,228,-9.0,True,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)

@@ -1,0 +1,5 @@
+attempts,valid,termination,size,method,parcels,seconds,assignments_tried,validator_ok,violations,instance_id,group_stamp,iterations,restarts,unassigned,nodes,trips,scheduling_model
+47,True,solved,daily,backtracking,47,0.8477234000019962,47,True,[],64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313),,,,,,
+,True,,daily,min_conflicts,47,1.1413162000026205,47,True,[],64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313),466,1,0,,,
+2279,True,solved,stress,backtracking,128,0.07159909999609226,2279,True,[],64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313),,,,19,19,sequential_trips_with_tick_level_bay
+51990,True,solved,stress,min_conflicts,128,1.764150699993479,51990,True,[],64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313),571,1,,,19,sequential_trips_with_tick_level_bay

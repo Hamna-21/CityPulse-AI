@@ -1,0 +1,10 @@
+target_distance_weight,rival_separation_weight,games,wins,draws,losses,mean_points,mean_final_target_distance,instance_id,group_stamp
+-3.0,0.5,4,2,2,0,0.75,2.5,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+-3.0,1.0,4,2,2,0,0.75,2.5,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+-3.0,2.0,4,2,2,0,0.75,4.0,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+-5.0,0.5,4,2,2,0,0.75,2.5,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+-5.0,1.0,4,2,2,0,0.75,2.5,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+-5.0,2.0,4,2,2,0,0.75,4.0,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+-8.0,0.5,4,2,2,0,0.75,2.5,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+-8.0,1.0,4,2,2,0,0.75,2.5,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+-8.0,2.0,4,2,2,0,0.75,4.0,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)

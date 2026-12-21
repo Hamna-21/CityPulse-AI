@@ -1,0 +1,9 @@
+target,evidence,exact,absolute_error,estimate,accepted,rejected,samples,instance_id,group_stamp
+delay,"{""weather"": 1, ""rush_hour"": 1}",0.6578568036821792,0.03445088862551304,0.6923076923076923,130,870,1000,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+delay,"{""weather"": 1, ""rush_hour"": 1}",0.6578568036821792,0.004013539725458259,0.653843263956721,13309,86691,100000,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+delay,"{""congestion"": 1}",0.7227525278891769,0.019031509669508617,0.7417840375586855,426,574,1000,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+delay,"{""congestion"": 1}",0.7227525278891769,0.0024945740022203067,0.7252471018913972,40975,59025,100000,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+vehicle_condition,"{""delay"": 1}",0.2731425529164243,0.01355553226745676,0.25958702064896755,339,661,1000,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+vehicle_condition,"{""delay"": 1}",0.2731425529164243,0.0021369293059846917,0.275279482222409,35691,64309,100000,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+vehicle_condition,"{""delay"": 1, ""sensor_outage"": 1}",0.24866569216966855,0.027196376795848687,0.27586206896551724,58,942,1000,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+vehicle_condition,"{""delay"": 1, ""sensor_outage"": 1}",0.24866569216966855,0.006067793411311334,0.24259789875835722,7329,92671,100000,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)

@@ -1,0 +1,298 @@
+{
+  "instance_id": "64409bfc",
+  "stamp": "Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)",
+  "extension": {
+    "fleet_size": 3,
+    "vehicle_capacity": 8,
+    "vehicle_capabilities": [
+      [
+        "standard",
+        "fragile"
+      ],
+      [
+        "standard"
+      ],
+      [
+        "standard",
+        "hazmat"
+      ]
+    ],
+    "special_parcel_classes": [
+      "fragile",
+      "hazmat"
+    ],
+    "parcels_per_day": 47,
+    "stress_test_parcels": 128,
+    "horizon_slots": 12,
+    "time_window_width_slots": 4,
+    "charging_bays": 1,
+    "bn_extra_causes": [
+      "vehicle_condition",
+      "sensor_outage"
+    ],
+    "risk_lambda": 1.53,
+    "disruptions": [
+      {
+        "slot": 2,
+        "type": "depot_outage",
+        "target": 2
+      },
+      {
+        "slot": 5,
+        "type": "rival_swarm",
+        "target": 4
+      },
+      {
+        "slot": 9,
+        "type": "rush_parcel",
+        "target": 5
+      }
+    ]
+  },
+  "risk_queries": 8,
+  "schedule_runs": [
+    {
+      "attempts": 47,
+      "valid": true,
+      "termination": "solved",
+      "size": "daily",
+      "method": "backtracking",
+      "parcels": 47,
+      "seconds": 0.8477234000019962,
+      "assignments_tried": 47,
+      "validator_ok": true,
+      "violations": []
+    },
+    {
+      "valid": true,
+      "iterations": 466,
+      "restarts": 1,
+      "unassigned": 0,
+      "size": "daily",
+      "method": "min_conflicts",
+      "parcels": 47,
+      "seconds": 1.1413162000026205,
+      "assignments_tried": 47,
+      "validator_ok": true,
+      "violations": []
+    },
+    {
+      "valid": true,
+      "attempts": 2279,
+      "nodes": 19,
+      "termination": "solved",
+      "violations": [],
+      "size": "stress",
+      "method": "backtracking",
+      "parcels": 128,
+      "seconds": 0.07159909999609226,
+      "assignments_tried": 2279,
+      "validator_ok": true,
+      "trips": 19,
+      "scheduling_model": "sequential_trips_with_tick_level_bay"
+    },
+    {
+      "valid": true,
+      "termination": "solved",
+      "iterations": 571,
+      "restarts": 1,
+      "attempts": 51990,
+      "violations": [],
+      "size": "stress",
+      "method": "min_conflicts",
+      "parcels": 128,
+      "seconds": 1.764150699993479,
+      "assignments_tried": 51990,
+      "validator_ok": true,
+      "trips": 19,
+      "scheduling_model": "sequential_trips_with_tick_level_bay"
+    }
+  ],
+  "risk_route_changed": true,
+  "daily_days_per_configuration": 10,
+  "summary": [
+    {
+      "configuration": "C0",
+      "metric": "delivered",
+      "n": 10,
+      "mean": 9.6,
+      "ci95_low": 7.187032359681915,
+      "ci95_high": 12.012967640318085
+    },
+    {
+      "configuration": "C0",
+      "metric": "undelivered",
+      "n": 10,
+      "mean": 42.4,
+      "ci95_low": 39.98703235968191,
+      "ci95_high": 44.812967640318085
+    },
+    {
+      "configuration": "C0",
+      "metric": "on_time",
+      "n": 10,
+      "mean": 0.18461538461538463,
+      "ci95_low": 0.13821216076311377,
+      "ci95_high": 0.23101860846765548
+    },
+    {
+      "configuration": "C0",
+      "metric": "route_cost",
+      "n": 10,
+      "mean": 390.6,
+      "ci95_low": 307.7892540793827,
+      "ci95_high": 473.41074592061733
+    },
+    {
+      "configuration": "C0",
+      "metric": "interceptions",
+      "n": 10,
+      "mean": 0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    {
+      "configuration": "C1",
+      "metric": "delivered",
+      "n": 10,
+      "mean": 52,
+      "ci95_low": 52.0,
+      "ci95_high": 52.0
+    },
+    {
+      "configuration": "C1",
+      "metric": "undelivered",
+      "n": 10,
+      "mean": 0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    {
+      "configuration": "C1",
+      "metric": "on_time",
+      "n": 10,
+      "mean": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    {
+      "configuration": "C1",
+      "metric": "route_cost",
+      "n": 10,
+      "mean": 1378.1,
+      "ci95_low": 1342.3409785250462,
+      "ci95_high": 1413.8590214749536
+    },
+    {
+      "configuration": "C1",
+      "metric": "interceptions",
+      "n": 10,
+      "mean": 0.9,
+      "ci95_low": 0.0,
+      "ci95_high": 2.935941446518384
+    },
+    {
+      "configuration": "C2",
+      "metric": "delivered",
+      "n": 10,
+      "mean": 52,
+      "ci95_low": 52.0,
+      "ci95_high": 52.0
+    },
+    {
+      "configuration": "C2",
+      "metric": "undelivered",
+      "n": 10,
+      "mean": 0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    {
+      "configuration": "C2",
+      "metric": "on_time",
+      "n": 10,
+      "mean": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    {
+      "configuration": "C2",
+      "metric": "route_cost",
+      "n": 10,
+      "mean": 1377.9,
+      "ci95_low": 1342.223758202237,
+      "ci95_high": 1413.5762417977633
+    },
+    {
+      "configuration": "C2",
+      "metric": "interceptions",
+      "n": 10,
+      "mean": 0.9,
+      "ci95_low": 0.0,
+      "ci95_high": 2.935941446518384
+    }
+  ],
+  "disruption_impacts": [
+    {
+      "event": "depot_outage",
+      "slot": 2,
+      "target": 2,
+      "affected_vehicles": "['V1', 'V2', 'V3']",
+      "affected_parcels": "['P0022', 'P0040', 'P0001', 'P0004', 'P0007', 'P0013', 'P0019', 'P0025', 'P0028', 'P0043']",
+      "recovery_valid": true,
+      "full_day_cost": 1395.0,
+      "without_event_cost": 1595.0,
+      "additional_cost": -200.0,
+      "full_day_delivered": 52,
+      "without_event_delivered": 52,
+      "additional_parcels": 0,
+      "additional_late": 0,
+      "extra_arrival_delay_slots": 33,
+      "matched_parcels": 52,
+      "full_validated": true,
+      "without_validated": true
+    },
+    {
+      "event": "rival_swarm",
+      "slot": 5,
+      "target": 4,
+      "affected_vehicles": "[]",
+      "affected_parcels": "[]",
+      "recovery_valid": true,
+      "full_day_cost": 1395.0,
+      "without_event_cost": 1395.0,
+      "additional_cost": 0.0,
+      "full_day_delivered": 52,
+      "without_event_delivered": 52,
+      "additional_parcels": 0,
+      "additional_late": 0,
+      "extra_arrival_delay_slots": 0,
+      "matched_parcels": 52,
+      "full_validated": true,
+      "without_validated": true
+    },
+    {
+      "event": "rush_parcel",
+      "slot": 9,
+      "target": 5,
+      "affected_vehicles": "[]",
+      "affected_parcels": "['R0901', 'R0902', 'R0903', 'R0904', 'R0905']",
+      "recovery_valid": true,
+      "full_day_cost": 1395.0,
+      "without_event_cost": 1621.0,
+      "additional_cost": -226.0,
+      "full_day_delivered": 52,
+      "without_event_delivered": 47,
+      "additional_parcels": 5,
+      "additional_late": 0,
+      "extra_arrival_delay_slots": 6,
+      "matched_parcels": 47,
+      "full_validated": true,
+      "without_validated": true
+    }
+  ],
+  "live_llm_status": "configured_not_evaluated_here",
+  "comparison_scope": "executed vehicle events with independent movement and delivery validation",
+  "official_requirements_met": true,
+  "completion_status": "PASS"
+}

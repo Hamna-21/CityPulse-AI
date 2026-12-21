@@ -1,0 +1,4 @@
+heuristic,found,solution_cost,nodes_expanded,runtime_seconds,wall_seconds,peak_memory_bytes,instance_id,group_stamp
+custom,True,211.0,1580,0.2512217000039527,0.2523330000040005,1945176,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+scaled_manhattan,True,211.0,2155,0.31086380000488134,0.312876399999368,2499912,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+farthest,True,211.0,1896,0.28276460000051884,0.28513679999741726,2248336,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)

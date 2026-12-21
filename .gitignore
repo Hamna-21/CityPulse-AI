@@ -1,8 +1,11 @@
 __pycache__/
-*.py[cod]
-.env
-results/*.csv
-results/*.json
-results/*.png
-results/*.html
+*.pyc
 .pytest_cache/
+.streamlit/*
+!.streamlit/config.toml
+.env
+.streamlit/secrets.toml
+AEGIS-OEL_Submission.zip
+outputs/llm_cache/
+outputs/ui_part_d_events.jsonl
+outputs/test_part_c_moves.svg

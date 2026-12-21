@@ -1,0 +1,3 @@
+algorithm,found,solution_cost,nodes_expanded,runtime_seconds,peak_memory_bytes,memory_limit_bytes,within_memory_limit,scope,instance_id,group_stamp
+A*,True,27.0,30,0.0047490000069956295,68064,67108864,True,"actual 38x38 grid, one generated stop, shared one-way edges",64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+IDS,True,27.0,462,0.044640300002356526,72616,67108864,True,"actual 38x38 grid, one generated stop, shared one-way edges",64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)

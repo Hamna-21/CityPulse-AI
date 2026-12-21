@@ -1,0 +1,60 @@
+{
+  "instance_id": "64409bfc",
+  "stamp": "Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)",
+  "cms_ids": [
+    "486820",
+    "471827",
+    "462417",
+    "475313"
+  ],
+  "grid_shape": [
+    38,
+    38
+  ],
+  "terrain_counts": {
+    "obstacles": 420,
+    "road": 420,
+    "grass": 311,
+    "mud": 202,
+    "ford": 91
+  },
+  "terrain_cost": {
+    "road": 1,
+    "grass": 3,
+    "mud": 7,
+    "ford": 8
+  },
+  "obstacle_density": 0.285,
+  "start": [
+    26,
+    3
+  ],
+  "delivery_stops": [
+    [
+      25,
+      9
+    ],
+    [
+      31,
+      9
+    ],
+    [
+      1,
+      23
+    ]
+  ],
+  "rival_type": "chaser",
+  "rival_cell": [
+    0,
+    37
+  ],
+  "rival_cell_rule": "free cell farthest from start by Manhattan distance; row and column ascending break ties",
+  "slip_probability": 0.11,
+  "rival_search_depth": 6,
+  "official_twists": [
+    "fog_partial_observability",
+    "one_way_streets"
+  ],
+  "fog_radius_assumption": 4,
+  "directed_edge_count": 2277
+}

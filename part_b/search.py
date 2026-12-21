@@ -50,7 +50,11 @@ class DeliveryProblem:
                  flood_enabled=False, fog_enabled=False, fog_radius=4,
                  deadlines=None, late_penalty=DEFAULT_LATE_PENALTY,
                  heuristic_variant="custom", heuristic_weight=1.5,
-                 elapsed_cost=0.0):
+                 elapsed_cost=0.0, cost_multiplier=None):
+        # Optional hook (project Step 1): f(from_cell, to_cell) -> factor >= 1
+        # that scales a road cost, e.g. 1 + lambda * P(delay) for risk-aware planning.
+        # Factors >= 1 keep the heuristic admissible.
+        self.cost_multiplier = cost_multiplier
         self.grid = np.asarray(grid, dtype=int)
         self.start = tuple(start)
         self.stops = tuple(tuple(x) for x in delivery_stops)
@@ -159,11 +163,13 @@ class DeliveryProblem:
             else:
                 terrain = TERRAIN_NAMES[int(new_grid[nxt])]
                 movement_cost = float(self.terrain_cost[terrain])
+            if self.cost_multiplier is not None:
+                movement_cost *= float(self.cost_multiplier(state.position, nxt))
             elapsed_cost = (state.elapsed_cost + movement_cost
                             if self.deadlines else state.elapsed_cost)
             transition_cost = movement_cost
             for i, stop in enumerate(self.stops):
-                if stop == nxt:
+                if stop == nxt and i not in state.delivered:
                     delivered.add(i)
                     if i < len(self.deadlines) and elapsed_cost > self.deadlines[i]:
                         transition_cost += self.late_penalty

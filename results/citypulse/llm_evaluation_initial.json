@@ -1,0 +1,1543 @@
+[
+  {
+    "request": "Plan the official route from the depot to delivery stop 1.",
+    "expected_tool": "plan_route",
+    "instance_id": "64409bfc",
+    "group_stamp": "Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)",
+    "cache_hit": false,
+    "selected_tool": "plan_route",
+    "arguments": {
+      "start": [
+        26,
+        3
+      ],
+      "goal": [
+        25,
+        9
+      ]
+    },
+    "tool_selection_correct": true,
+    "validation": "passed",
+    "execution_success": true,
+    "tool_output": {
+      "ok": true,
+      "path": [
+        [
+          26,
+          3
+        ],
+        [
+          25,
+          3
+        ],
+        [
+          25,
+          4
+        ],
+        [
+          24,
+          4
+        ],
+        [
+          24,
+          5
+        ],
+        [
+          24,
+          6
+        ],
+        [
+          24,
+          7
+        ],
+        [
+          24,
+          8
+        ],
+        [
+          25,
+          8
+        ],
+        [
+          25,
+          9
+        ]
+      ],
+      "cost": 27.0
+    }
+  },
+  {
+    "request": "Find a route from the official depot to delivery stop 2.",
+    "expected_tool": "plan_route",
+    "instance_id": "64409bfc",
+    "group_stamp": "Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)",
+    "cache_hit": false,
+    "selected_tool": "plan_route",
+    "arguments": {
+      "start": [
+        26,
+        3
+      ],
+      "goal": [
+        31,
+        9
+      ]
+    },
+    "tool_selection_correct": true,
+    "validation": "passed",
+    "execution_success": true,
+    "tool_output": {
+      "ok": true,
+      "path": [
+        [
+          26,
+          3
+        ],
+        [
+          25,
+          3
+        ],
+        [
+          25,
+          4
+        ],
+        [
+          24,
+          4
+        ],
+        [
+          24,
+          5
+        ],
+        [
+          24,
+          6
+        ],
+        [
+          24,
+          7
+        ],
+        [
+          24,
+          8
+        ],
+        [
+          25,
+          8
+        ],
+        [
+          25,
+          9
+        ],
+        [
+          25,
+          10
+        ],
+        [
+          25,
+          11
+        ],
+        [
+          26,
+          11
+        ],
+        [
+          27,
+          11
+        ],
+        [
+          27,
+          12
+        ],
+        [
+          28,
+          12
+        ],
+        [
+          29,
+          12
+        ],
+        [
+          29,
+          11
+        ],
+        [
+          30,
+          11
+        ],
+        [
+          30,
+          10
+        ],
+        [
+          31,
+          10
+        ],
+        [
+          31,
+          9
+        ]
+      ],
+      "cost": 64.0
+    }
+  },
+  {
+    "request": "What is the delay risk if weather and rush hour are both active?",
+    "expected_tool": "query_risk",
+    "instance_id": "64409bfc",
+    "group_stamp": "Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)",
+    "cache_hit": false,
+    "selected_tool": "query_risk",
+    "arguments": {
+      "evidence": {
+        "weather": 1,
+        "rush_hour": 1
+      }
+    },
+    "tool_selection_correct": true,
+    "validation": "passed",
+    "execution_success": true,
+    "tool_output": {
+      "ok": true,
+      "evidence": {
+        "weather": 1,
+        "rush_hour": 1
+      },
+      "delay_probability": 0.4378369416789207
+    }
+  },
+  {
+    "request": "Estimate delay risk when vehicle condition is poor.",
+    "expected_tool": "query_risk",
+    "instance_id": "64409bfc",
+    "group_stamp": "Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)",
+    "cache_hit": false,
+    "validation": "failed",
+    "execution_success": false,
+    "error": "ValidationError: Invalid CityPulse tool call: {'error': 'Missing values for weather, rush_hour, congestion, and sensor_outage.'}"
+  },
+  {
+    "request": "Estimate delay risk when a sensor outage is active.",
+    "expected_tool": "query_risk",
+    "instance_id": "64409bfc",
+    "group_stamp": "Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)",
+    "cache_hit": false,
+    "selected_tool": "query_risk",
+    "arguments": {
+      "evidence": {
+        "weather": 0,
+        "rush_hour": 0,
+        "congestion": 0,
+        "vehicle_condition": 0,
+        "sensor_outage": 1
+      }
+    },
+    "tool_selection_correct": true,
+    "validation": "passed",
+    "execution_success": true,
+    "tool_output": {
+      "ok": true,
+      "evidence": {
+        "weather": 0,
+        "rush_hour": 0,
+        "congestion": 0,
+        "vehicle_condition": 0,
+        "sensor_outage": 1
+      },
+      "delay_probability": 0.7744360902255639
+    }
+  },
+  {
+    "request": "Run today's official company delivery simulation.",
+    "expected_tool": "simulate",
+    "instance_id": "64409bfc",
+    "group_stamp": "Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)",
+    "cache_hit": false,
+    "selected_tool": "simulate",
+    "arguments": {},
+    "tool_selection_correct": true,
+    "validation": "passed",
+    "execution_success": true,
+    "tool_output": {
+      "ok": true,
+      "generated": 52,
+      "delivered": 52,
+      "undelivered": 0,
+      "on_time_rate": 1.0,
+      "executed_cost": 1933.0,
+      "interceptions": 0,
+      "slips": 50,
+      "replans": 239,
+      "adversarial_searches": 3,
+      "adversarial_nodes": 1269,
+      "disruptions": 3,
+      "events": 867,
+      "depot_returns_blocked": 0,
+      "validated": true,
+      "violations": []
+    }
+  },
+  {
+    "request": "Simulate the company day with seed 110228657731104.",
+    "expected_tool": "simulate",
+    "instance_id": "64409bfc",
+    "group_stamp": "Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)",
+    "cache_hit": false,
+    "selected_tool": "simulate",
+    "arguments": {
+      "seed": 110228657731104
+    },
+    "tool_selection_correct": true,
+    "validation": "passed",
+    "execution_success": true,
+    "tool_output": {
+      "ok": true,
+      "generated": 52,
+      "delivered": 52,
+      "undelivered": 0,
+      "on_time_rate": 1.0,
+      "executed_cost": 1477.0,
+      "interceptions": 0,
+      "slips": 48,
+      "replans": 185,
+      "adversarial_searches": 0,
+      "adversarial_nodes": 0,
+      "disruptions": 3,
+      "events": 671,
+      "depot_returns_blocked": 0,
+      "validated": true,
+      "violations": []
+    }
+  },
+  {
+    "request": "Reschedule the official daily fleet parcels.",
+    "expected_tool": "reschedule",
+    "instance_id": "64409bfc",
+    "group_stamp": "Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)",
+    "cache_hit": false,
+    "selected_tool": "reschedule",
+    "arguments": {},
+    "tool_selection_correct": true,
+    "validation": "passed",
+    "execution_success": true,
+    "tool_output": {
+      "ok": true,
+      "schedule": [
+        [
+          "P0003",
+          "V1",
+          9,
+          [
+            1,
+            23
+          ],
+          "fragile"
+        ],
+        [
+          "P0036",
+          "V3",
+          10,
+          [
+            1,
+            23
+          ],
+          "hazmat"
+        ],
+        [
+          "P0018",
+          "V1",
+          9,
+          [
+            1,
+            23
+          ],
+          "fragile"
+        ],
+        [
+          "P0006",
+          "V1",
+          11,
+          [
+            1,
+            23
+          ],
+          "standard"
+        ],
+        [
+          "P0009",
+          "V1",
+          11,
+          [
+            1,
+            23
+          ],
+          "standard"
+        ],
+        [
+          "P0027",
+          "V1",
+          11,
+          [
+            1,
+            23
+          ],
+          "standard"
+        ],
+        [
+          "P0030",
+          "V1",
+          11,
+          [
+            1,
+            23
+          ],
+          "standard"
+        ],
+        [
+          "P0033",
+          "V3",
+          8,
+          [
+            1,
+            23
+          ],
+          "hazmat"
+        ],
+        [
+          "P0008",
+          "V3",
+          6,
+          [
+            31,
+            9
+          ],
+          "hazmat"
+        ],
+        [
+          "P0039",
+          "V1",
+          11,
+          [
+            1,
+            23
+          ],
+          "standard"
+        ],
+        [
+          "P0044",
+          "V3",
+          6,
+          [
+            31,
+            9
+          ],
+          "hazmat"
+        ],
+        [
+          "P0045",
+          "V1",
+          11,
+          [
+            1,
+            23
+          ],
+          "standard"
+        ],
+        [
+          "P0021",
+          "V1",
+          9,
+          [
+            1,
+            23
+          ],
+          "standard"
+        ],
+        [
+          "P0024",
+          "V1",
+          9,
+          [
+            1,
+            23
+          ],
+          "standard"
+        ],
+        [
+          "P0042",
+          "V1",
+          9,
+          [
+            1,
+            23
+          ],
+          "standard"
+        ],
+        [
+          "P0007",
+          "V1",
+          1,
+          [
+            25,
+            9
+          ],
+          "fragile"
+        ],
+        [
+          "P0012",
+          "V1",
+          9,
+          [
+            1,
+            23
+          ],
+          "standard"
+        ],
+        [
+          "P0013",
+          "V1",
+          1,
+          [
+            25,
+            9
+          ],
+          "fragile"
+        ],
+        [
+          "P0015",
+          "V1",
+          9,
+          [
+            1,
+            23
+          ],
+          "standard"
+        ],
+        [
+          "P0016",
+          "V1",
+          0,
+          [
+            25,
+            9
+          ],
+          "fragile"
+        ],
+        [
+          "P0025",
+          "V1",
+          2,
+          [
+            25,
+            9
+          ],
+          "fragile"
+        ],
+        [
+          "P0037",
+          "V1",
+          0,
+          [
+            25,
+            9
+          ],
+          "fragile"
+        ],
+        [
+          "P0043",
+          "V1",
+          2,
+          [
+            25,
+            9
+          ],
+          "fragile"
+        ],
+        [
+          "P0046",
+          "V1",
+          2,
+          [
+            25,
+            9
+          ],
+          "fragile"
+        ],
+        [
+          "P0002",
+          "V1",
+          7,
+          [
+            31,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0020",
+          "V1",
+          7,
+          [
+            31,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0023",
+          "V1",
+          7,
+          [
+            31,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0029",
+          "V1",
+          7,
+          [
+            31,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0032",
+          "V1",
+          7,
+          [
+            31,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0035",
+          "V1",
+          7,
+          [
+            31,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0004",
+          "V1",
+          0,
+          [
+            25,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0005",
+          "V1",
+          5,
+          [
+            31,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0011",
+          "V1",
+          5,
+          [
+            31,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0014",
+          "V1",
+          5,
+          [
+            31,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0017",
+          "V1",
+          5,
+          [
+            31,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0038",
+          "V1",
+          5,
+          [
+            31,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0047",
+          "V1",
+          5,
+          [
+            31,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0010",
+          "V1",
+          0,
+          [
+            25,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0026",
+          "V1",
+          4,
+          [
+            31,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0041",
+          "V1",
+          4,
+          [
+            31,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0001",
+          "V1",
+          1,
+          [
+            25,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0019",
+          "V1",
+          2,
+          [
+            25,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0022",
+          "V1",
+          1,
+          [
+            25,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0028",
+          "V1",
+          0,
+          [
+            25,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0031",
+          "V1",
+          0,
+          [
+            25,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0034",
+          "V1",
+          3,
+          [
+            25,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0040",
+          "V1",
+          2,
+          [
+            25,
+            9
+          ],
+          "standard"
+        ]
+      ],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "attempts": 47,
+        "termination": "solved"
+      }
+    }
+  },
+  {
+    "request": "Make a fresh daily fleet schedule with seed 110228657731104.",
+    "expected_tool": "reschedule",
+    "instance_id": "64409bfc",
+    "group_stamp": "Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)",
+    "cache_hit": false,
+    "selected_tool": "reschedule",
+    "arguments": {
+      "seed": 110228657731104
+    },
+    "tool_selection_correct": true,
+    "validation": "passed",
+    "execution_success": true,
+    "tool_output": {
+      "ok": true,
+      "schedule": [
+        [
+          "P0036",
+          "V1",
+          11,
+          [
+            1,
+            23
+          ],
+          "fragile"
+        ],
+        [
+          "P0009",
+          "V1",
+          11,
+          [
+            1,
+            23
+          ],
+          "standard"
+        ],
+        [
+          "P0015",
+          "V1",
+          11,
+          [
+            1,
+            23
+          ],
+          "standard"
+        ],
+        [
+          "P0024",
+          "V1",
+          11,
+          [
+            1,
+            23
+          ],
+          "standard"
+        ],
+        [
+          "P0039",
+          "V1",
+          11,
+          [
+            1,
+            23
+          ],
+          "standard"
+        ],
+        [
+          "P0042",
+          "V1",
+          11,
+          [
+            1,
+            23
+          ],
+          "standard"
+        ],
+        [
+          "P0030",
+          "V1",
+          10,
+          [
+            1,
+            23
+          ],
+          "fragile"
+        ],
+        [
+          "P0006",
+          "V3",
+          8,
+          [
+            1,
+            23
+          ],
+          "hazmat"
+        ],
+        [
+          "P0012",
+          "V1",
+          10,
+          [
+            1,
+            23
+          ],
+          "standard"
+        ],
+        [
+          "P0014",
+          "V1",
+          6,
+          [
+            31,
+            9
+          ],
+          "fragile"
+        ],
+        [
+          "P0047",
+          "V3",
+          8,
+          [
+            31,
+            9
+          ],
+          "hazmat"
+        ],
+        [
+          "P0017",
+          "V3",
+          5,
+          [
+            31,
+            9
+          ],
+          "hazmat"
+        ],
+        [
+          "P0005",
+          "V1",
+          6,
+          [
+            31,
+            9
+          ],
+          "fragile"
+        ],
+        [
+          "P0011",
+          "V1",
+          6,
+          [
+            31,
+            9
+          ],
+          "fragile"
+        ],
+        [
+          "P0020",
+          "V1",
+          6,
+          [
+            31,
+            9
+          ],
+          "fragile"
+        ],
+        [
+          "P0045",
+          "V1",
+          10,
+          [
+            1,
+            23
+          ],
+          "standard"
+        ],
+        [
+          "P0003",
+          "V1",
+          9,
+          [
+            1,
+            23
+          ],
+          "fragile"
+        ],
+        [
+          "P0018",
+          "V1",
+          9,
+          [
+            1,
+            23
+          ],
+          "standard"
+        ],
+        [
+          "P0022",
+          "V1",
+          2,
+          [
+            25,
+            9
+          ],
+          "fragile"
+        ],
+        [
+          "P0010",
+          "V3",
+          1,
+          [
+            25,
+            9
+          ],
+          "hazmat"
+        ],
+        [
+          "P0027",
+          "V1",
+          9,
+          [
+            1,
+            23
+          ],
+          "fragile"
+        ],
+        [
+          "P0029",
+          "V1",
+          7,
+          [
+            31,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0041",
+          "V1",
+          7,
+          [
+            31,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0044",
+          "V1",
+          7,
+          [
+            31,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0023",
+          "V1",
+          6,
+          [
+            31,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0031",
+          "V1",
+          0,
+          [
+            25,
+            9
+          ],
+          "fragile"
+        ],
+        [
+          "P0034",
+          "V3",
+          1,
+          [
+            25,
+            9
+          ],
+          "hazmat"
+        ],
+        [
+          "P0033",
+          "V1",
+          9,
+          [
+            1,
+            23
+          ],
+          "fragile"
+        ],
+        [
+          "P0038",
+          "V1",
+          6,
+          [
+            31,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0040",
+          "V1",
+          3,
+          [
+            25,
+            9
+          ],
+          "fragile"
+        ],
+        [
+          "P0046",
+          "V1",
+          0,
+          [
+            25,
+            9
+          ],
+          "fragile"
+        ],
+        [
+          "P0002",
+          "V1",
+          6,
+          [
+            31,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0016",
+          "V1",
+          0,
+          [
+            25,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0021",
+          "V1",
+          9,
+          [
+            1,
+            23
+          ],
+          "standard"
+        ],
+        [
+          "P0037",
+          "V1",
+          0,
+          [
+            25,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0001",
+          "V1",
+          2,
+          [
+            25,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0004",
+          "V1",
+          2,
+          [
+            25,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0007",
+          "V1",
+          2,
+          [
+            25,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0008",
+          "V1",
+          4,
+          [
+            31,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0013",
+          "V1",
+          2,
+          [
+            25,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0019",
+          "V1",
+          2,
+          [
+            25,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0025",
+          "V1",
+          2,
+          [
+            25,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0026",
+          "V1",
+          4,
+          [
+            31,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0028",
+          "V1",
+          2,
+          [
+            25,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0043",
+          "V1",
+          3,
+          [
+            25,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0032",
+          "V1",
+          4,
+          [
+            31,
+            9
+          ],
+          "standard"
+        ],
+        [
+          "P0035",
+          "V1",
+          4,
+          [
+            31,
+            9
+          ],
+          "standard"
+        ]
+      ],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "attempts": 47,
+        "termination": "solved"
+      }
+    }
+  },
+  {
+    "request": "Plan the official route from the depot to delivery stop 3.",
+    "expected_tool": "plan_route",
+    "instance_id": "64409bfc",
+    "group_stamp": "Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)",
+    "cache_hit": false,
+    "selected_tool": "plan_route",
+    "arguments": {
+      "start": [
+        26,
+        3
+      ],
+      "goal": [
+        1,
+        23
+      ]
+    },
+    "tool_selection_correct": true,
+    "validation": "passed",
+    "execution_success": true,
+    "tool_output": {
+      "ok": true,
+      "path": [
+        [
+          26,
+          3
+        ],
+        [
+          25,
+          3
+        ],
+        [
+          25,
+          4
+        ],
+        [
+          24,
+          4
+        ],
+        [
+          24,
+          5
+        ],
+        [
+          24,
+          6
+        ],
+        [
+          24,
+          7
+        ],
+        [
+          24,
+          8
+        ],
+        [
+          25,
+          8
+        ],
+        [
+          25,
+          9
+        ],
+        [
+          25,
+          10
+        ],
+        [
+          25,
+          11
+        ],
+        [
+          24,
+          11
+        ],
+        [
+          24,
+          12
+        ],
+        [
+          24,
+          13
+        ],
+        [
+          24,
+          14
+        ],
+        [
+          24,
+          15
+        ],
+        [
+          24,
+          16
+        ],
+        [
+          24,
+          17
+        ],
+        [
+          23,
+          17
+        ],
+        [
+          23,
+          18
+        ],
+        [
+          22,
+          18
+        ],
+        [
+          21,
+          18
+        ],
+        [
+          21,
+          19
+        ],
+        [
+          21,
+          20
+        ],
+        [
+          22,
+          20
+        ],
+        [
+          22,
+          21
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          20,
+          22
+        ],
+        [
+          19,
+          22
+        ],
+        [
+          18,
+          22
+        ],
+        [
+          17,
+          22
+        ],
+        [
+          17,
+          23
+        ],
+        [
+          16,
+          23
+        ],
+        [
+          16,
+          24
+        ],
+        [
+          15,
+          24
+        ],
+        [
+          14,
+          24
+        ],
+        [
+          14,
+          23
+        ],
+        [
+          13,
+          23
+        ],
+        [
+          12,
+          23
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          10,
+          23
+        ],
+        [
+          9,
+          23
+        ],
+        [
+          8,
+          23
+        ],
+        [
+          8,
+          24
+        ],
+        [
+          7,
+          24
+        ],
+        [
+          6,
+          24
+        ],
+        [
+          5,
+          24
+        ],
+        [
+          4,
+          24
+        ],
+        [
+          3,
+          24
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          1,
+          23
+        ]
+      ],
+      "cost": 152.0
+    }
+  }
+]

@@ -1,0 +1,11 @@
+depth,algorithm,nodes,value,cutoffs,pruning_percent,selected_move,rival_type,instance_id,group_stamp
+2,Minimax,17,-20.5,0,0.0,up,chaser,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+2,Alpha-Beta,17,-20.5,0,0.0,up,chaser,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+3,Minimax,59,-18.5,0,0.0,up,chaser,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+3,Alpha-Beta,39,-18.5,8,33.898305084745765,up,chaser,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+4,Minimax,171,-21.0,0,0.0,up,chaser,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+4,Alpha-Beta,101,-21.0,24,40.93567251461988,up,chaser,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+5,Minimax,579,-17.0,0,0.0,up,chaser,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+5,Alpha-Beta,227,-17.0,48,60.79447322970639,up,chaser,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+6,Minimax,1701,-18.0,0,0.0,up,chaser,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
+6,Alpha-Beta,368,-18.0,113,78.36566725455614,up,chaser,64409bfc,Hamna Mushtaq (486820) | Khansa Farooq (471827) | Sara Amin (462417) | Faiza Malik (475313)
